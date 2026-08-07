@@ -1,0 +1,44 @@
+# Compiled files
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Auto-generated files
+dependency-reduced-pom.xml
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+
+# Test results
+results.json
+results.csv
+benchmark-*.html
+
+# Data files (keep sample, exclude generated)
+data/*.txt
+!data/sample-relationships.txt
+!data/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
